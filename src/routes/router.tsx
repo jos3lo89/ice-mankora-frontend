@@ -18,6 +18,7 @@ import {
   NotFound,
   ProductsPage,
   RegisterUserPage,
+  SalesReportPage,
   SignInPage,
   SplitBillPage,
   TableDetailMozo,
@@ -125,6 +126,14 @@ export const router = createBrowserRouter([
         element: (
           <Suspense fallback={<Loading />}>
             <CategoriesManagementPage />
+          </Suspense>
+        ),
+      },
+      {
+        path: "/admin/sales-report",
+        element: (
+          <Suspense fallback={<Loading />}>
+            <SalesReportPage />
           </Suspense>
         ),
       },

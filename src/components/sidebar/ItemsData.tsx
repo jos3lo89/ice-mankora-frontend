@@ -62,6 +62,17 @@ export const sideBarData = {
           },
         ],
       },
+      {
+        title: "Reportes",
+        url: "#",
+        icon: BoxIcon,
+        items: [
+          {
+            title: "Reporte de Ventas",
+            url: "/admin/sales-report",
+          },
+        ],
+      },
     ],
 
     [Roles.CAJERO]: [
