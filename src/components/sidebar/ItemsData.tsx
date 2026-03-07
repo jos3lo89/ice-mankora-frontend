@@ -71,6 +71,10 @@ export const sideBarData = {
             title: "Reporte de Ventas",
             url: "/admin/sales-report",
           },
+          {
+            title: "Reporte de productos",
+            url: "/admin/products-report",
+          },
         ],
       },
     ],

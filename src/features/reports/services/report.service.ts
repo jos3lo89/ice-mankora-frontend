@@ -1,5 +1,8 @@
 import axiosInstance from "@/lib/axios";
-import type { getSalesReportRes } from "../interfaces/report.interface";
+import type {
+  getSalesReportRes,
+  RankingProductsResponse,
+} from "../interfaces/report.interface";
 
 class ReportService {
   private readonly baseUrl = "/reports";
@@ -14,6 +17,20 @@ class ReportService {
         },
       },
     );
+    return data;
+  }
+
+  async getProductsReport(qry: {
+    fecha_inicio: string;
+    fecha_fin: string;
+  }): Promise<RankingProductsResponse> {
+    const { data } = await axiosInstance.get<RankingProductsResponse>(
+      `${this.baseUrl}/products`,
+      {
+        params: qry,
+      },
+    );
+
     return data;
   }
 }
