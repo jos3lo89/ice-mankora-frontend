@@ -63,3 +63,7 @@ export const CashRegisterPDFView = lazy(
 export const SalesReportPage = lazy(
   () => import("@/features/reports/pages/SalesReportPage"),
 );
+
+export const ProductsReportPage = lazy(
+  () => import("@/features/reports/pages/ProductsReportPage"),
+);

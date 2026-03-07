@@ -7,3 +7,13 @@ export const useGetSalesReports = (startDate: string, endDate: string) => {
     queryFn: () => reportService.getSalesReports(startDate, endDate),
   });
 };
+
+export const useGetRankingProducts = (qry: {
+  fecha_inicio: string;
+  fecha_fin: string;
+}) => {
+  return useQuery({
+    queryKey: ["ranking", "products", qry],
+    queryFn: () => reportService.getProductsReport(qry),
+  });
+};

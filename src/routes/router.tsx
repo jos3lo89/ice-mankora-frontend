@@ -17,6 +17,7 @@ import {
   FloorMapPage,
   NotFound,
   ProductsPage,
+  ProductsReportPage,
   RegisterUserPage,
   SalesReportPage,
   SignInPage,
@@ -134,6 +135,14 @@ export const router = createBrowserRouter([
         element: (
           <Suspense fallback={<Loading />}>
             <SalesReportPage />
+          </Suspense>
+        ),
+      },
+      {
+        path: "/admin/products-report",
+        element: (
+          <Suspense fallback={<Loading />}>
+            <ProductsReportPage />
           </Suspense>
         ),
       },

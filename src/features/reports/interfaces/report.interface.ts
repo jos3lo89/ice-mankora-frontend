@@ -27,3 +27,19 @@ export interface DetalleProducto {
   precio_unitario: number;
   total_vendido: number;
 }
+
+// report ranking products
+export interface RankingProductsResponse {
+  fecha_inicio: string;
+  fecha_fin: string;
+  total_productos: number;
+  productos: Producto[];
+}
+
+export interface Producto {
+  ranking: number;
+  productId: string;
+  nombre: string;
+  categoria: string;
+  cantidad_vendida: number;
+}
